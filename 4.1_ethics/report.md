@@ -3,7 +3,7 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Yadav`, `Elesh`, `Teenzin`
+- Group members: `Yadav`, `Elesh`, `Teenzin and Ratna`
 - Roles (first half → second half):  
   - Research Lead: `Elesh`  
   - Discussion Lead: `Teenzin`  
